@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Implement Adam Optimizer Step](https://www.tensortonic.com/problems/adam-optimizer?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement one vectorized Adam optimizer step in NumPy with first and second moments, bias correction, and elementwise parameter updates. |
+| [Implement AdamW (Decoupled Weight Decay)](https://www.tensortonic.com/problems/adamw-optimizer?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement one AdamW optimizer step in NumPy with first and second moments plus decoupled weight decay. |
 | [Bernoulli Probability Mass Function & Moments](https://www.tensortonic.com/problems/bernoulli-pmf?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the Bernoulli probability mass function, expected value, and variance for a valid success probability. |
 | [Binomial Probability Mass Function](https://www.tensortonic.com/problems/binomial-pmf-cdf?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute binomial probability mass and cumulative probabilities from trial count, success probability, and outcome. |
 | [Bootstrap Mean & Confidence Interval](https://www.tensortonic.com/problems/bootstrap-mean?utm_source=github&utm_medium=community&utm_campaign=solutions) | Estimate a sample mean and confidence interval through reproducible bootstrap resampling of numeric observations. |
